@@ -3,7 +3,7 @@
 > **TERMS OF SERVICE WARNING:**
 > Using automated tools, bots, or external chess engines on **Chess.com** (including live games, rated puzzles, and Puzzle Rush) is **strictly against Chess.com's Terms of Service** and can result in permanent account suspension or bans.
 >
-> This repository was created strictly for **university / academic research** on real-time computer vision, automated game-state extraction, and search-engine integration, as well as **offline synthetic benchmarking** (`--benchmark`). Do not use it on live accounts or against human opponents.
+> This repository was created strictly for **university / academic research** on real-time computer vision, automated game-state extraction and search-engine integration.. Do not use it on live accounts or against human opponents.
 
 ---
 
