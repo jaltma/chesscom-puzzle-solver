@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chess-puzzle-solver"
+version = "0.1.0"
+description = "High-speed screen-scanning Chess.com puzzle solver powered by template matching and Stockfish."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "opencv-python-headless>=4.9.0",
+    "mss>=9.0.0",
+    "pillow>=10.0.0",
+    "python-chess>=1.10.0",
+    "pynput>=1.7.6",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

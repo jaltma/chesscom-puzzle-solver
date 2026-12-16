@@ -1,0 +1,22 @@
+# Virtual environments & Python build caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+src/*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Local runtime assets (downloaded binaries, user config, calibrated sprites)
+assets/stockfish/
+assets/config.json
+assets/profiles/
+
+# IDE & OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
